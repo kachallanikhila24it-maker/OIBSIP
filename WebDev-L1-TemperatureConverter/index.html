@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tempora | Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="./script.js" defer></script>
+</head>
+<body>
+
+    <main class="page">
+        <header class="header">
+            <div class="logo">°T</div>
+            <h1>Tempora</h1>
+            <p>Temperature Converter</p>
+        </header>
+
+        <section class="converter-card">
+            <div class="card-heading">
+                <h2>Convert Temperature</h2>
+                <p>Quick, simple and accurate conversion.</p>
+            </div>
+
+            <div class="input-group">
+                <label for="temperature">Enter Temperature</label>
+                <input
+                    type="number"
+                    id="temperature"
+                    placeholder="e.g. 25"
+                    step="any"
+                >
+            </div>
+
+            <div class="unit-row">
+                <div class="input-group">
+                    <label for="fromUnit">From</label>
+                    <select id="fromUnit">
+                        <option value="Celsius">Celsius (°C)</option>
+                        <option value="Fahrenheit">Fahrenheit (°F)</option>
+                        <option value="Kelvin">Kelvin (K)</option>
+                    </select>
+                </div>
+
+                <button id="swapBtn" class="swap-btn" type="button"
+                    aria-label="Swap units">⇄</button>
+
+                <div class="input-group">
+                    <label for="toUnit">To</label>
+                    <select id="toUnit">
+                        <option value="Fahrenheit">Fahrenheit (°F)</option>
+                        <option value="Celsius">Celsius (°C)</option>
+                        <option value="Kelvin">Kelvin (K)</option>
+                    </select>
+                </div>
+            </div>
+
+            <button id="convertBtn" class="convert-btn" type="button">
+                Convert Temperature
+            </button>
+
+            <div class="result-box" aria-live="polite">
+                <span class="result-label">CONVERTED RESULT</span>
+                <h2 id="result">--</h2>
+                <p id="resultDescription">Your result will appear here</p>
+            </div>
+
+            <button id="resetBtn" class="reset-btn" type="button">
+                Reset Converter
+            </button>
+        </section>
+
+        <footer>
+            <p>Designed with care | Tempora © 2026</p>
+        </footer>
+    </main>
+
+</body>
+</html>
